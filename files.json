@@ -2,6 +2,12 @@
 	"app": 1,
 	"files": [
 		{
+			"full": 18556,
+			"name": "areas1-edf207e38782",
+			"sha": "fc26214428cbf340bf3d8d9a13c02b3a450f39736d713e1e7af1fa991e3f80dd",
+			"size": 5656
+		},
+		{
 			"full": 28294520,
 			"name": "armour_black1-8f4aa20ca26f",
 			"sha": "5bc821c53a53daea9f9fd56a84691ad365ebf5aad711d6bb2df7c694de777f15",
@@ -81,15 +87,15 @@
 		},
 		{
 			"full": 19447612,
-			"name": "built1-920b42a1d5b7",
-			"sha": "73e701ee7cd5a6bc5ce54f7a91ff6173a53b60393d7e4a1c1e20b1671e9ab860",
-			"size": 16789864
+			"name": "built1-d8331d891bca",
+			"sha": "d40712a5c73d6c2fdc06a23428168d155769c20d76304c3e748cf3f78f01bb45",
+			"size": 16789880
 		},
 		{
-			"full": 4144184,
-			"name": "chars_bodies1-e386cdb56c92",
-			"sha": "a32aadab5cbf5d9b9f8078c50f233f6ca50525fe2c60ad3ea0e164339b982f3c",
-			"size": 4016360
+			"full": 4948368,
+			"name": "chars_bodies1-a5e832561158",
+			"sha": "53882e057cd865b78edbdd7dd2af03a496ecb4b7d706bf310fcb0c4e83657d3f",
+			"size": 4770400
 		},
 		{
 			"full": 176024,
@@ -116,16 +122,22 @@
 			"size": 9645408
 		},
 		{
-			"full": 33556696,
-			"name": "chars_ranger2-905d7bafb68c",
-			"sha": "0f9a097dc7f2330dc71e9286783fb2ca6f9bfff29b4e0282adca903e88d1ae55",
-			"size": 19116456
+			"full": 22369984,
+			"name": "chars_ranger2-a5aeea0cc571",
+			"sha": "f1731b521cb57a32d58d63279d39c7f03a1d42407bd8bf3ecf0d49d80d996ed8",
+			"size": 10791120
 		},
 		{
-			"full": 4196256,
-			"name": "chars_regular1-13132f5f2a90",
-			"sha": "b34808ebb238ba97ce4715b8cc9d0950b80b50a7a017e229a5e734f192447587",
-			"size": 2945408
+			"full": 33557064,
+			"name": "chars_ranger3-eea15d9d641e",
+			"sha": "595361b7560cde96f35f6b191b9477f32cf47ffb12387f93436115a980b688b2",
+			"size": 19116536
+		},
+		{
+			"full": 8392392,
+			"name": "chars_regular1-48cf9aa1a11e",
+			"sha": "9284e7ac9b1a45233c9a07a58c29a4e55af84af6d4dc176488f694407c395245",
+			"size": 5869688
 		},
 		{
 			"full": 30762620,
@@ -152,6 +164,12 @@
 			"size": 18768888
 		},
 		{
+			"full": 502388,
+			"name": "quests1-b7878052f22d",
+			"sha": "90b7a2f72757fffe645d1048984d2b0a2d85fc959005128666f7040c4f3766da",
+			"size": 114360
+		},
+		{
 			"full": 572152,
 			"name": "sfx1-abb3eb60a2d7",
 			"sha": "6390ed277daf99e71f31a1b43d8924edd984658c0e3f1e646eb8a8d09eddc17a",
@@ -164,10 +182,16 @@
 			"size": 7787368
 		},
 		{
-			"full": 39499008,
-			"name": "village1-031f7c48650d",
-			"sha": "75a773c4551822cfa39075716631ce463671895da08ecc37d95f7be69e6bdfba",
-			"size": 29940208
+			"full": 12877340,
+			"name": "ui1-1eb95488905a",
+			"sha": "a1712f0149fe2d8de7d298c2a7b2ef926430a5930e8e75d558da6f5afbbb502e",
+			"size": 12770880
+		},
+		{
+			"full": 40641392,
+			"name": "village1-0c0ce999a13c",
+			"sha": "91f0490cb3e98199eb7637b8a1747bb298abf16b25af41465f587b51a5a17266",
+			"size": 31084400
 		},
 		{
 			"full": 36702360,
@@ -176,10 +200,10 @@
 			"size": 26471272
 		},
 		{
-			"full": 6999156,
-			"name": "village3-b70ae5be8487",
-			"sha": "24ed93d0a19b01d178dd07d40e119d4f55b791f0e3e82ee3ce85d6d3b693c101",
-			"size": 4450432
+			"full": 7106208,
+			"name": "village3-ae33042241d4",
+			"sha": "b77f2f89a581f6bca5380de6a6cf5a0483474faf10b833e0dc3e9478aad13d2b",
+			"size": 4545648
 		},
 		{
 			"full": 28060124,
@@ -188,11 +212,11 @@
 			"size": 12525272
 		},
 		{
-			"full": 155948,
-			"name": "code1-2266104d0fa8",
-			"sha": "9659b01bd2749baa60d024bdddbfd639f66ab507c3c57a9fa6a6be062a21f41d",
-			"size": 140632
+			"full": 226212,
+			"name": "code1-9382ef650588",
+			"sha": "548cef922e7edb626b205ed03176eb8fcc5e772ff9090a0bb741a88ad6660b98",
+			"size": 205224
 		}
 	],
-	"version": "0.7"
+	"version": "9"
 }
