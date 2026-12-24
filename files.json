@@ -2,10 +2,10 @@
 	"app": 1,
 	"files": [
 		{
-			"full": 18556,
-			"name": "areas1-edf207e38782",
-			"sha": "fc26214428cbf340bf3d8d9a13c02b3a450f39736d713e1e7af1fa991e3f80dd",
-			"size": 5656
+			"full": 1465212,
+			"name": "areas1-cd9ff10b0ede",
+			"sha": "1c599a80787886fef01db44ba58c9a56a8b81524799c74feaaa0ffbe77e8c773",
+			"size": 1026264
 		},
 		{
 			"full": 28294520,
@@ -86,10 +86,40 @@
 			"size": 30652496
 		},
 		{
-			"full": 19447612,
-			"name": "built1-d8331d891bca",
-			"sha": "d40712a5c73d6c2fdc06a23428168d155769c20d76304c3e748cf3f78f01bb45",
-			"size": 16789880
+			"full": 33188536,
+			"name": "built1-f0bbf37f4fe7",
+			"sha": "ed31c184d2c2cd83d374056915c8878cf5f582ac55b261664a83cba3dad41be6",
+			"size": 23148080
+		},
+		{
+			"full": 35555404,
+			"name": "built2-e49ff5ba7074",
+			"sha": "1e13c8e7bfb16f86553b5c85dd47674fac64da88fe142e77eb80492cba325798",
+			"size": 31495752
+		},
+		{
+			"full": 41564112,
+			"name": "built3-f98a97fd6914",
+			"sha": "97e337f33b39302d0be246ddb1a277e9f4a56e4ffb1b114d990a85169b140d9e",
+			"size": 35837424
+		},
+		{
+			"full": 38044768,
+			"name": "built4-dc33ea81422c",
+			"sha": "1c89e11da3b03cbf96bf98d7fbc86b757368552133952f6cc7c33c8bb07be054",
+			"size": 32469744
+		},
+		{
+			"full": 41924376,
+			"name": "built5-800effad5ed4",
+			"sha": "d6806fc4cb5d35e542d1e37e786993c562a1ad9ae22e2eee06496437d1ecb6c5",
+			"size": 35664656
+		},
+		{
+			"full": 8009172,
+			"name": "built6-aa79960c1a29",
+			"sha": "3e95dc6ad1e80e4b39d66837eed58eca3f19d1a8f235c4dc2467904db87798c9",
+			"size": 7408720
 		},
 		{
 			"full": 4948368,
@@ -158,16 +188,34 @@
 			"size": 180200
 		},
 		{
-			"full": 36979640,
-			"name": "nature1-25a9b11d378f",
-			"sha": "2db4805e0d67cd5b73b33c89c59d6bca7c95931c0a0dea0bd02a39ef07c45700",
-			"size": 18768888
+			"full": 772,
+			"name": "life1-68abfb619dd4",
+			"sha": "d3db0d6c1c6c0bc51523acf815e387b1c57ffa261de9b25d689f510420650fd6",
+			"size": 472
 		},
 		{
-			"full": 502388,
-			"name": "quests1-b7878052f22d",
-			"sha": "90b7a2f72757fffe645d1048984d2b0a2d85fc959005128666f7040c4f3766da",
-			"size": 114360
+			"full": 37984836,
+			"name": "nature1-f69f54a32622",
+			"sha": "c0bf693bca38402d2189fee8f243341e0bfab9523800e8af6b41b2d19dbc9980",
+			"size": 20754768
+		},
+		{
+			"full": 6881244,
+			"name": "nature2-29a11443a746",
+			"sha": "66aae6ff27e3595f4aeb6afde9ff72078f92715e51263925a264ce78b47f54b4",
+			"size": 4942592
+		},
+		{
+			"full": 18413668,
+			"name": "props1-7e10a1b1913a",
+			"sha": "0b3e6660a9d9e09aeeccff9dd2b4d6390637fdf6e4d246a6380f5c60fd6e4659",
+			"size": 11469464
+		},
+		{
+			"full": 575028,
+			"name": "quests1-e08ad7800445",
+			"sha": "0c61fcff5b62d17926180a5bced4a918906d0e6c7cc008ccfec76d2d4db6557c",
+			"size": 121848
 		},
 		{
 			"full": 572152,
@@ -188,22 +236,22 @@
 			"size": 12770880
 		},
 		{
-			"full": 40641392,
-			"name": "village1-0c0ce999a13c",
-			"sha": "91f0490cb3e98199eb7637b8a1747bb298abf16b25af41465f587b51a5a17266",
-			"size": 31084400
+			"full": 40700196,
+			"name": "village1-77e3b1fbbe2e",
+			"sha": "6d917ef52a6dca89d663d7f1746075de8d23dd46cdf3cb9ac9315b661a847fe4",
+			"size": 31939136
 		},
 		{
-			"full": 36702360,
-			"name": "village2-f5abfc1cf205",
-			"sha": "2f94a4a5fc3ecec66522c6293ebb3f25f1bc8fef5fe0ec94755d0ecbbeaf3a2a",
-			"size": 26471272
+			"full": 38100692,
+			"name": "village2-d4f65abcabb8",
+			"sha": "165c07de04a759b8d3f19e8327afda42fcd3684f5c02d3fe34965cea2f25f81d",
+			"size": 25820688
 		},
 		{
-			"full": 7106208,
-			"name": "village3-ae33042241d4",
-			"sha": "b77f2f89a581f6bca5380de6a6cf5a0483474faf10b833e0dc3e9478aad13d2b",
-			"size": 4545648
+			"full": 12712792,
+			"name": "village3-379e6b4b2130",
+			"sha": "b2b7e164c2aac41fcbae87297a67878bc18fd9b5b878e3d3bec03d69805d1735",
+			"size": 8971248
 		},
 		{
 			"full": 28060124,
@@ -212,11 +260,11 @@
 			"size": 12525272
 		},
 		{
-			"full": 226212,
-			"name": "code1-9382ef650588",
-			"sha": "548cef922e7edb626b205ed03176eb8fcc5e772ff9090a0bb741a88ad6660b98",
-			"size": 205224
+			"full": 247196,
+			"name": "code1-21e9c19f5e85",
+			"sha": "3c8b1ee1e3a60280893f497b7df38196fcf4a7aee6d13a52108d40167585d5e1",
+			"size": 214040
 		}
 	],
-	"version": "9"
+	"version": "0.10"
 }
