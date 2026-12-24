@@ -87,9 +87,9 @@
 		},
 		{
 			"full": 41256204,
-			"name": "built1-4dd3c6a3178d",
-			"sha": "e2344b550b265a81559b026191f18e3fc9f57493bce313fdbac5cb16a9509040",
-			"size": 25120000
+			"name": "built1-11a9ab64824d",
+			"sha": "ef31a9e1f8eae52d07a6caf9efe194cd593752f858ac93fff717353a036b8f3c",
+			"size": 25114288
 		},
 		{
 			"full": 41508568,
@@ -104,10 +104,10 @@
 			"size": 33894592
 		},
 		{
-			"full": 32782124,
-			"name": "built4-528f65b6622f",
-			"sha": "da101569a4dd95120ccd24f637b8723891e11b66d3c422a418c693ca9a415d5a",
-			"size": 28458128
+			"full": 32617228,
+			"name": "built4-175f0e1c4760",
+			"sha": "ffb76ef8561e56d0d854b53a18181e76832fdc42fb3d928510c3a88915f69bc8",
+			"size": 28306528
 		},
 		{
 			"full": 41563068,
@@ -122,10 +122,10 @@
 			"size": 36982864
 		},
 		{
-			"full": 27580740,
-			"name": "built7-fb958be38a81",
-			"sha": "f82a8ce492419e6d12703949212324be11a78045d83d15254456711fa801b09a",
-			"size": 23846072
+			"full": 27580804,
+			"name": "built7-547ebab10aee",
+			"sha": "85786f73124850311befe05764d018ebcf7569a81068977f57a03afb84067f0a",
+			"size": 23846248
 		},
 		{
 			"full": 4950736,
@@ -182,6 +182,12 @@
 			"size": 18592720
 		},
 		{
+			"full": 13983496,
+			"name": "dyes1-36bb2873319f",
+			"sha": "8d0ac881bc469474db3c345b92f6ce9c3bb120550752952d8055eb4ef75d5d49",
+			"size": 6271440
+		},
+		{
 			"full": 73224,
 			"name": "fonts1-de3de7daf44e",
 			"sha": "064514c672f30f60c3a8ef229f08660dfecad4f9c1b571da75ec71b28160cc04",
@@ -192,6 +198,12 @@
 			"name": "fx1-c254e27ba107",
 			"sha": "2e87a2b958e13103fabae67c906093681271e97d571775784bd724ede754d822",
 			"size": 180200
+		},
+		{
+			"full": 3783272,
+			"name": "home1-e72e543df5b8",
+			"sha": "405b61c903d25ddafdd62f5903e33b055caea81296dd58bc50575817f43d31a1",
+			"size": 3294936
 		},
 		{
 			"full": 5776,
@@ -266,11 +278,11 @@
 			"size": 12525272
 		},
 		{
-			"full": 332660,
-			"name": "code1-7d7ce39c9604",
-			"sha": "2a9202a982a59658d021855f5974f7886df61d86548c7b3ec6c489dc59741bb4",
-			"size": 293384
+			"full": 352752,
+			"name": "code1-9db248800fc7",
+			"sha": "eb6ca5eb124b0ff5539196385065efb34e6d16e89cde1be7e1192a106263d1ab",
+			"size": 313144
 		}
 	],
-	"version": "0.15"
+	"version": "0.16"
 }
