@@ -218,10 +218,10 @@
 			"size": 17120768
 		},
 		{
-			"full": 575636,
-			"name": "quests1-4d0335df3c98",
-			"sha": "aadf0276abbbb88663b3791926fe1f3e01c5bcd70eb83cb163085eb222536d99",
-			"size": 121912
+			"full": 731908,
+			"name": "quests1-79b29f982196",
+			"sha": "dd74b42e99c0342c5422e62a246ff7c16dfeeaea8d3eca3c4f40668c8a336a3c",
+			"size": 155768
 		},
 		{
 			"full": 1193024,
@@ -266,11 +266,11 @@
 			"size": 12525272
 		},
 		{
-			"full": 328820,
-			"name": "code1-0c09d1c19d9f",
-			"sha": "1d20ffc1789a32d6a97f827354f5c33b685481caba42ede891b537305e575b23",
-			"size": 289256
+			"full": 332660,
+			"name": "code1-7d7ce39c9604",
+			"sha": "2a9202a982a59658d021855f5974f7886df61d86548c7b3ec6c489dc59741bb4",
+			"size": 293384
 		}
 	],
-	"version": "0.14"
+	"version": "0.15"
 }
