@@ -2,10 +2,10 @@
 	"app": 1,
 	"files": [
 		{
-			"full": 1465212,
-			"name": "areas1-cd9ff10b0ede",
-			"sha": "1c599a80787886fef01db44ba58c9a56a8b81524799c74feaaa0ffbe77e8c773",
-			"size": 1026264
+			"full": 1486928,
+			"name": "areas1-2a8050cd6af5",
+			"sha": "9efc9630b202e88a0f30ebd0ce8e7a77f84676611f06158c09030ace295c919c",
+			"size": 1029016
 		},
 		{
 			"full": 28294520,
@@ -86,40 +86,46 @@
 			"size": 30652496
 		},
 		{
-			"full": 33188536,
-			"name": "built1-f0bbf37f4fe7",
-			"sha": "ed31c184d2c2cd83d374056915c8878cf5f582ac55b261664a83cba3dad41be6",
-			"size": 23148080
+			"full": 41256204,
+			"name": "built1-4dd3c6a3178d",
+			"sha": "e2344b550b265a81559b026191f18e3fc9f57493bce313fdbac5cb16a9509040",
+			"size": 25120000
 		},
 		{
-			"full": 35555404,
-			"name": "built2-e49ff5ba7074",
-			"sha": "1e13c8e7bfb16f86553b5c85dd47674fac64da88fe142e77eb80492cba325798",
-			"size": 31495752
+			"full": 41508568,
+			"name": "built2-621681464ffe",
+			"sha": "a7eea9683cd9603b3fb7e90c9a1725967206401eecc42c1ef9f922b63f47191d",
+			"size": 31945632
 		},
 		{
-			"full": 41564112,
-			"name": "built3-f98a97fd6914",
-			"sha": "97e337f33b39302d0be246ddb1a277e9f4a56e4ffb1b114d990a85169b140d9e",
-			"size": 35837424
+			"full": 38217448,
+			"name": "built3-87caef4ddd4d",
+			"sha": "ce3eb056acda20c21ff611a83d6fe3dc087ca3ea3d7b5c2e5fb3e342f3b840e9",
+			"size": 33894592
 		},
 		{
-			"full": 38044768,
-			"name": "built4-dc33ea81422c",
-			"sha": "1c89e11da3b03cbf96bf98d7fbc86b757368552133952f6cc7c33c8bb07be054",
-			"size": 32469744
+			"full": 32782124,
+			"name": "built4-528f65b6622f",
+			"sha": "da101569a4dd95120ccd24f637b8723891e11b66d3c422a418c693ca9a415d5a",
+			"size": 28458128
 		},
 		{
-			"full": 41924376,
-			"name": "built5-800effad5ed4",
-			"sha": "d6806fc4cb5d35e542d1e37e786993c562a1ad9ae22e2eee06496437d1ecb6c5",
-			"size": 35664656
+			"full": 41563068,
+			"name": "built5-f1aa39d31e74",
+			"sha": "e2eff92bf6b1300485ca3fdea3cb805d8a1a6365b6bee77770f68e6e65e7f781",
+			"size": 36180048
 		},
 		{
-			"full": 8009172,
-			"name": "built6-aa79960c1a29",
-			"sha": "3e95dc6ad1e80e4b39d66837eed58eca3f19d1a8f235c4dc2467904db87798c9",
-			"size": 7408720
+			"full": 40970584,
+			"name": "built6-ba18c4baeeea",
+			"sha": "9d0268cd1338f268649a8f7489f69d0d90b9f1789aeb0e824b3311b8d0548710",
+			"size": 36982864
+		},
+		{
+			"full": 27580740,
+			"name": "built7-fb958be38a81",
+			"sha": "f82a8ce492419e6d12703949212324be11a78045d83d15254456711fa801b09a",
+			"size": 23846072
 		},
 		{
 			"full": 4948368,
@@ -188,10 +194,10 @@
 			"size": 180200
 		},
 		{
-			"full": 772,
-			"name": "life1-68abfb619dd4",
-			"sha": "d3db0d6c1c6c0bc51523acf815e387b1c57ffa261de9b25d689f510420650fd6",
-			"size": 472
+			"full": 5776,
+			"name": "life1-178e9ef1e918",
+			"sha": "153251b96caf929fa6a30b32fff4e7c99f328a93f9278175d838ad7aae1b27cd",
+			"size": 2760
 		},
 		{
 			"full": 37984836,
@@ -206,22 +212,22 @@
 			"size": 4942592
 		},
 		{
-			"full": 18413668,
-			"name": "props1-7e10a1b1913a",
-			"sha": "0b3e6660a9d9e09aeeccff9dd2b4d6390637fdf6e4d246a6380f5c60fd6e4659",
-			"size": 11469464
+			"full": 24097460,
+			"name": "props1-8d6be0497236",
+			"sha": "90ef8759408befeb41c917500538753dc22eb7bf2f7ca66f3393c5098706aab8",
+			"size": 17120768
 		},
 		{
-			"full": 575028,
-			"name": "quests1-e08ad7800445",
-			"sha": "0c61fcff5b62d17926180a5bced4a918906d0e6c7cc008ccfec76d2d4db6557c",
-			"size": 121848
+			"full": 575636,
+			"name": "quests1-4d0335df3c98",
+			"sha": "aadf0276abbbb88663b3791926fe1f3e01c5bcd70eb83cb163085eb222536d99",
+			"size": 121912
 		},
 		{
-			"full": 572152,
-			"name": "sfx1-abb3eb60a2d7",
-			"sha": "6390ed277daf99e71f31a1b43d8924edd984658c0e3f1e646eb8a8d09eddc17a",
-			"size": 520792
+			"full": 1193024,
+			"name": "sfx1-d614bce3ead5",
+			"sha": "30d5c779b6d58f696e498d96cc249b469dcb4a818132f4416f6d271ca2680047",
+			"size": 1049800
 		},
 		{
 			"full": 8389228,
@@ -260,11 +266,11 @@
 			"size": 12525272
 		},
 		{
-			"full": 247356,
-			"name": "code1-dbd70d7927e6",
-			"sha": "5324a1120e40816f426ea9ed57aa36aa47bd64e372b617843ea89e9317254c20",
-			"size": 214232
+			"full": 265916,
+			"name": "code1-7ed6a6085a5c",
+			"sha": "ce0e4052e03718ce54dc6e3ff8bd7e44963610a55b90bafe7c044e5a1db40141",
+			"size": 229944
 		}
 	],
-	"version": "0.10"
+	"version": "0.11"
 }
