@@ -80,6 +80,12 @@
 			"size": 190008
 		},
 		{
+			"full": 78912,
+			"name": "armour_staff1-9f390bebb229",
+			"sha": "4ebe53d50cde6819ada97a2e0d9826344e2619499d69451dfd9d6c7244cbac3d",
+			"size": 78952
+		},
+		{
 			"full": 33316816,
 			"name": "armour_warrior1-89c33805cc11",
 			"sha": "299a12d64413c8a7982c0edc7d7996ffcff9df0e77ed5f0098542e1d711e9ef3",
@@ -122,28 +128,46 @@
 			"size": 36982864
 		},
 		{
-			"full": 27580804,
-			"name": "built7-547ebab10aee",
-			"sha": "85786f73124850311befe05764d018ebcf7569a81068977f57a03afb84067f0a",
-			"size": 23846248
+			"full": 27581540,
+			"name": "built7-5debc8bdf013",
+			"sha": "93c39141de70a0f6c2e8e9dd1160c093d2489f3dbb0f67647d0633d8d083edb8",
+			"size": 23849256
 		},
 		{
-			"full": 4950736,
-			"name": "chars_bodies1-53070fb40bda",
-			"sha": "7e27cfe8694adeacde1e1d0eda3cd84c1d44fd3a3c4d834f8c045fd94d3c110d",
-			"size": 4776000
+			"full": 12045764,
+			"name": "chars_bodies1-5b9c11f75cb6",
+			"sha": "33fcf66db2baa4a2d5b2a33459fea40ddee23b1671b011808931bf48a97ada55",
+			"size": 8490312
 		},
 		{
-			"full": 176024,
-			"name": "chars_eye1-abaaf72b2cca",
-			"sha": "20af15ecbec72754d018cc6ef214f6bdf537f8d12e0a7858c5e005b75aeddc03",
-			"size": 77016
+			"full": 13456688,
+			"name": "chars_elf1-4754a8e7e11f",
+			"sha": "ca89fb27c6ca1e9c0de90734434210f3d5639c302e736fb3f350daf8f98f3d63",
+			"size": 4306336
+		},
+		{
+			"full": 351908,
+			"name": "chars_eye1-52806b02aa12",
+			"sha": "3b47b6b4f98c9371a6d9685c0ab09ad4dc57f6cbe3d189eff8370b93f0b3e501",
+			"size": 92536
+		},
+		{
+			"full": 11186144,
+			"name": "chars_fantasyhair1-72f175c0adb1",
+			"sha": "8da950f8a1a930d352fc8a677aa75dd1e0568b7f6983bfe540de2132ecfd67d2",
+			"size": 6057256
 		},
 		{
 			"full": 22372116,
 			"name": "chars_hair1-a82f0872d7e7",
 			"sha": "8f156bc8c6a3a66122c34efe5513d4db1e100e727dd4b6650fb39bbd3ad28749",
 			"size": 15077872
+		},
+		{
+			"full": 14858352,
+			"name": "chars_orc1-a6406900d5a6",
+			"sha": "bf87eb4679e3332b121bdda72533338c336feffe04d5043ff44ddca38697bf22",
+			"size": 4788240
 		},
 		{
 			"full": 27965124,
@@ -188,16 +212,16 @@
 			"size": 6271440
 		},
 		{
-			"full": 73224,
-			"name": "fonts1-de3de7daf44e",
-			"sha": "064514c672f30f60c3a8ef229f08660dfecad4f9c1b571da75ec71b28160cc04",
-			"size": 71464
+			"full": 809984,
+			"name": "fonts1-e0da9f6b53ee",
+			"sha": "accdd7d573ef5bc39993e7f948b9f28d104d0eb9e6dc8b20ee6ee6d29638d4d6",
+			"size": 806664
 		},
 		{
-			"full": 182208,
-			"name": "fx1-c254e27ba107",
-			"sha": "2e87a2b958e13103fabae67c906093681271e97d571775784bd724ede754d822",
-			"size": 180200
+			"full": 855076,
+			"name": "fx1-f2866e060843",
+			"sha": "09ed81ce2422f1817bad03145c0e7a8fec520e4aa8dc37907defcbf3a6e84add",
+			"size": 850584
 		},
 		{
 			"full": 3783272,
@@ -212,10 +236,10 @@
 			"size": 2760
 		},
 		{
-			"full": 3482036,
-			"name": "maps1-8c3e868d7555",
-			"sha": "4c7e5a1d6595bab35781c9b7d259e95c624796c3a7cee9b3cf6f41e823b3f92f",
-			"size": 3482152
+			"full": 3545176,
+			"name": "maps1-f569c913b715",
+			"sha": "4374c4238e0e47b4cb5be6f2b8b120893a36d577769d82bbc8e9a6f12a3171fe",
+			"size": 3542408
 		},
 		{
 			"full": 37137264,
@@ -242,10 +266,10 @@
 			"size": 17120768
 		},
 		{
-			"full": 744076,
-			"name": "quests1-77eccd4d909a",
-			"sha": "cb110d7c6b59964607c893ca9b9e5b74915f03004ae9acfbfcde33b529f6ddad",
-			"size": 158264
+			"full": 747756,
+			"name": "quests1-83a2ba80c9cb",
+			"sha": "d443829ebe8e244172eb097a578af2060f7f4e7f3481415a6f218eb73afa0cf3",
+			"size": 159304
 		},
 		{
 			"full": 1193024,
@@ -260,16 +284,16 @@
 			"size": 7787368
 		},
 		{
-			"full": 2122736,
-			"name": "sounds1-85f0e5d3253d",
-			"sha": "4481fbef1b160e4a00f8253152ac960bef64b94dcebde5be1bd06534f74331f4",
-			"size": 1967624
+			"full": 3189616,
+			"name": "sounds1-4e0e711a33e3",
+			"sha": "11265c8d5fa9f22554a2aefd63f5a59aa0d28caa7d580c60c18eb83f0e3f217f",
+			"size": 2620312
 		},
 		{
-			"full": 12979528,
-			"name": "ui1-053743bfeebb",
-			"sha": "d7c512bcd62ad0e50b9f4297613a2320b6f00e96831ef85322ca353a05c731d2",
-			"size": 12854384
+			"full": 13147076,
+			"name": "ui1-9fca90f38293",
+			"sha": "082f0df7a0f27c22c297846d1d95e6d3e476b75fe121dba7b75edd818cca76ad",
+			"size": 12998544
 		},
 		{
 			"full": 40700196,
@@ -296,11 +320,11 @@
 			"size": 12525272
 		},
 		{
-			"full": 399548,
-			"name": "code1-12a253b6f59d",
-			"sha": "61561e41951bc4f74e1f31e46670148c7e2efdc66cf4b4571bb218c8c0834be6",
-			"size": 357368
+			"full": 451452,
+			"name": "code1-b08f2387b0cf",
+			"sha": "a816d9faea2bfb33599fed4f2517d1fa31b5f72a89a544134924a240aa479117",
+			"size": 403992
 		}
 	],
-	"version": "0.18"
+	"version": "0.19"
 }
