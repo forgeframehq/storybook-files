@@ -212,6 +212,12 @@
 			"size": 2760
 		},
 		{
+			"full": 37137264,
+			"name": "music1-4443cd61c8c9",
+			"sha": "626f23610f98e013819217d6b10107a0ee1e2a36a52e20be23f36609855adc17",
+			"size": 37134616
+		},
+		{
 			"full": 37984836,
 			"name": "nature1-f69f54a32622",
 			"sha": "c0bf693bca38402d2189fee8f243341e0bfab9523800e8af6b41b2d19dbc9980",
@@ -230,10 +236,10 @@
 			"size": 17120768
 		},
 		{
-			"full": 731908,
-			"name": "quests1-79b29f982196",
-			"sha": "dd74b42e99c0342c5422e62a246ff7c16dfeeaea8d3eca3c4f40668c8a336a3c",
-			"size": 155768
+			"full": 744076,
+			"name": "quests1-77eccd4d909a",
+			"sha": "cb110d7c6b59964607c893ca9b9e5b74915f03004ae9acfbfcde33b529f6ddad",
+			"size": 158264
 		},
 		{
 			"full": 1193024,
@@ -246,6 +252,12 @@
 			"name": "sky1-633f039a039b",
 			"sha": "83c3aa7fbc2f3b263a58065671293e1eb7bfa0b65f02bee092db9995ce5841cc",
 			"size": 7787368
+		},
+		{
+			"full": 2122736,
+			"name": "sounds1-85f0e5d3253d",
+			"sha": "4481fbef1b160e4a00f8253152ac960bef64b94dcebde5be1bd06534f74331f4",
+			"size": 1967624
 		},
 		{
 			"full": 12979528,
@@ -278,11 +290,11 @@
 			"size": 12525272
 		},
 		{
-			"full": 352752,
-			"name": "code1-9db248800fc7",
-			"sha": "eb6ca5eb124b0ff5539196385065efb34e6d16e89cde1be7e1192a106263d1ab",
-			"size": 313144
+			"full": 384256,
+			"name": "code1-3703e640e72a",
+			"sha": "c7968c86386558169379d0e005c37592bb1d30516f298cb6eade59bd8f98e9a7",
+			"size": 342360
 		}
 	],
-	"version": "0.16"
+	"version": "0.17"
 }
