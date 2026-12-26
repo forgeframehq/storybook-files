@@ -2,10 +2,10 @@
 	"app": 1,
 	"files": [
 		{
-			"full": 1486928,
-			"name": "areas1-2a8050cd6af5",
-			"sha": "9efc9630b202e88a0f30ebd0ce8e7a77f84676611f06158c09030ace295c919c",
-			"size": 1029016
+			"full": 1487184,
+			"name": "areas1-39aef07e6fc4",
+			"sha": "b9034be249e9c4f7b0adaf9dd2c23efb71d674d2cc466c9444ecf2ecda6f1f54",
+			"size": 1029096
 		},
 		{
 			"full": 5148,
@@ -158,16 +158,16 @@
 			"size": 36982864
 		},
 		{
-			"full": 27581604,
-			"name": "built7-4e9754cb5f2b",
-			"sha": "2bfee9c977743c78c2d47cad976202ca407ee5f48e046309be66c1e9e35f8adb",
-			"size": 23849320
+			"full": 27754004,
+			"name": "built7-f6f1eb6f5372",
+			"sha": "248b763cfc6370382e00c7faf48dea11b20268b38840c083658fa4280c99ef3c",
+			"size": 23972008
 		},
 		{
-			"full": 15507012,
-			"name": "chars_bodies1-4e408622fbfc",
-			"sha": "b0cb0e3d1f0194606af524d8649c1391f68c858f5d06f776f8895b0a19087cf8",
-			"size": 11960416
+			"full": 18457636,
+			"name": "chars_bodies1-28c8aa25f611",
+			"sha": "cf499a0cb4d54e6682971b6ce8586c5de49eeb9a4697068412a895043127c960",
+			"size": 14906440
 		},
 		{
 			"full": 13456688,
@@ -296,16 +296,16 @@
 			"size": 17120768
 		},
 		{
-			"full": 1261580,
-			"name": "quests1-fe31322bc8e2",
-			"sha": "c298f6db2b14c9ed6fb08d0ee17bd92f5d298b60d19e9b5fc948991b73b11cf6",
-			"size": 216216
+			"full": 1459188,
+			"name": "quests1-4912b79b9f50",
+			"sha": "5c33b98a984b50c3176beefc3b5fe5e565c3f1d39bbb066d12dae569fc692242",
+			"size": 293992
 		},
 		{
-			"full": 1193024,
-			"name": "sfx1-d614bce3ead5",
-			"sha": "30d5c779b6d58f696e498d96cc249b469dcb4a818132f4416f6d271ca2680047",
-			"size": 1049800
+			"full": 1324784,
+			"name": "sfx1-bd136ed56626",
+			"sha": "eee4abd80fe6f8adf2fc78a753e40ee9f3dba905f453ba5d6915e6266e04f18b",
+			"size": 1098472
 		},
 		{
 			"full": 8389228,
@@ -350,11 +350,11 @@
 			"size": 12525272
 		},
 		{
-			"full": 489000,
-			"name": "code1-a0f6567ba599",
-			"sha": "7cef8d27ca086ea9e6bfed69f38b57d83169e0ba4fe614eccfcf38d2c0b9ce05",
-			"size": 440648
+			"full": 570288,
+			"name": "code1-b641dfeb6672",
+			"sha": "429c6c1ea532375a9c6a0e87dad91b387b4c6f1e7c07d642ea1a49b591369e06",
+			"size": 517848
 		}
 	],
-	"version": "0.20"
+	"version": "0.21"
 }
